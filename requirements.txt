@@ -1,0 +1,7 @@
+# 扫雷游戏依赖
+# 安装命令（在项目目录下执行）：
+#   pip install -r requirements.txt
+# 或仅安装 Pygame：
+#   pip install pygame
+
+pygame>=2.5.0
